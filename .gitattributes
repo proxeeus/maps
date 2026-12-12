@@ -1,0 +1,2 @@
+# Store every file byte-for-byte: .map/.nav/.wtr/.path are binary and must not be touched.
+* -text
